@@ -1,0 +1,3 @@
+﻿mode,examples,correct_boundaries,missed_boundaries,extra_boundaries,precision,recall,f1
+no_punctuation,50,17,183,73,0.188889,0.085000,0.117241
+punctuated,50,196,4,57,0.774704,0.980000,0.865342
